@@ -1,0 +1,1 @@
+Assets folder for icons and images. Add game icons here.
